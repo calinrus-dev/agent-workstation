@@ -28,7 +28,7 @@ GitHub content is English, terse and technical. Open source leads the profile:
 | Project | Repository | Stack | Release |
 | --- | --- | --- | --- |
 | OpticDeck | [opticdeck](https://github.com/calinrus-dev/opticdeck) | Go | v0.3.0 |
-| Better Visual | [better-magnifier](https://github.com/calinrus-dev/better-magnifier) | C++ (Windhawk mod) | v1.2.0 |
+| Better Visual | [better-visual](https://github.com/calinrus-dev/better-visual) | C++ (Windhawk mod) | v1.2.0 |
 | FrameVolt | [framevolt](https://github.com/calinrus-dev/framevolt) | Python, Java | v0.1.0 |
 | CloudDesk | [clouddesk](https://github.com/calinrus-dev/clouddesk) | Rust/Tauri, React, Python | v0.1.0, experimental |
 | agent-workstation | [agent-workstation](https://github.com/calinrus-dev/agent-workstation) | Shell, PowerShell | — |
