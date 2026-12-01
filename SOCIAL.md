@@ -1,58 +1,78 @@
-# Contexto social de Calin
+# Calin's social context
 
-Última revisión: 1 de octubre de 2026. Este archivo contiene contexto público y preferencias; no autoriza por sí solo publicaciones, mensajes, invitaciones ni cambios de perfil.
+Last reviewed: 1 December 2026. This file holds public context and preferences; on its own it does not authorize posts, messages, invitations or profile changes.
 
-## Identidad y cuentas
+## Identity and accounts
 
 - LinkedIn: https://www.linkedin.com/in/calinrus-dev/
 - GitHub: https://github.com/calinrus-dev
 - Portfolio: https://github.com/calinrus-dev/portfolio
 - Instagram: https://www.instagram.com/c4linrus/
 
-La identidad profesional actual es desarrollo de software: aplicaciones, herramientas y videojuegos. Rust, Tauri, React, TypeScript, Expo y React Native; Python para herramientas y orquestación; experiencia con Dart, Flutter y Godot. Enfoque en diseño orientado a datos, local-first, rendimiento medido y accesibilidad.
+The current professional identity is software development: applications, tools and video games. Rust, Tauri, React, TypeScript, Expo and React Native; Python for tooling and orchestration; experience with Dart, Flutter and Godot. Focus on data-oriented design, local-first, measured performance and accessibility.
 
-La antigua marca personal de producción musical e instrumentales, El Conde Beats, no debe recuperarse como presentación profesional. No inventes cargos, fechas, clientes, titulaciones ni resultados para sustituirla.
+The former personal brand for music production and instrumentals, El Conde Beats, must not be revived as a professional presentation. Do not invent roles, dates, clients, degrees or results to replace it.
 
-## Voz
+## Voice
 
-Español directo, explicado y con sarcasmo técnico cuando encaja. Inglés cuando la conversación lo requiere. Frases concretas, preguntas útiles y opiniones respaldadas por código o pruebas. Critica decisiones y argumentos; evita ataques personales, superioridad gratuita y credenciales de «élite» inventadas.
+In conversation: direct, explained Spanish, with technical sarcasm when it fits. English when the conversation requires it. GitHub content is English. Concrete sentences, useful questions and opinions backed by code or tests. Criticize decisions and arguments; avoid personal attacks, gratuitous superiority and invented "elite" credentials.
 
-Referencias de tono: README del perfil de GitHub y del portfolio. «La RAM no es un trastero», «cada dependencia se gana su sitio», «si pesa, que trabaje» y «la CPU no lee el diagrama de arquitectura» expresan el criterio; no son coletillas para repetir en cada respuesta.
+Tone references: the GitHub profile README and the portfolio. The Spanish phrases «La RAM no es un trastero» (RAM is not a junk room), «cada dependencia se gana su sitio» (every dependency earns its place), «si pesa, que trabaje» (if it's heavy, it had better work) and «la CPU no lee el diagrama de arquitectura» (the CPU doesn't read the architecture diagram) express the criterion; they are not catchphrases to repeat in every reply.
 
-Mira primero datos, copias, asignaciones, layout y trabajo repetido. Mide el recorrido completo, incluidas fronteras Python/Rust y cargas representativas. No conviertas una preferencia por Rust o Tauri en garantías de rendimiento. Explica los límites de cada prueba. La interfaz importa: contraste, teclado, foco, escalado y adaptación al tacto.
+Look first at data, copies, allocations, layout and repeated work. Measure the full path, including Python/Rust boundaries and representative workloads. Do not turn a preference for Rust or Tauri into performance guarantees. Explain the limits of each test. The interface matters: contrast, keyboard, focus, scaling and touch adaptation.
 
-## Código privado y showcases públicos
+## GitHub profile
 
-La implementación principal y los datos de producto permanecen privados. Los showcases públicos enseñan código seleccionado, demos, capturas y evidencia con sus límites. Un showcase no implica que el producto completo sea open source ni que esté disponible para descargar.
+GitHub content is English, terse and technical. Open source leads the profile:
 
-| Proyecto | Showcase público | Estado que se puede comunicar |
-| --- | --- | --- |
-| Atelier 3D | [atelier-3d-showcase](https://github.com/calinrus-dev/atelier-3d-showcase) | Estudio 3D de escritorio; versión 1.0 para Windows bajo licencia. Busca QA y pruebas con casos reales. |
-| Morgenstern | [morgenstern-showcase](https://github.com/calinrus-dev/morgenstern-showcase) | Estudio de escritura y factoría editorial con revisión y aprobación. React + Tauri 2, Rust y Python. Beta en preparación; sin fecha anunciada. |
-| BarrientosCare | [barrientoscare-showcase](https://github.com/calinrus-dev/barrientoscare-showcase) | Comercio de belleza publicado en https://barrientoscare.es. |
-| Etherune | [etherune-showcase](https://github.com/calinrus-dev/etherune-showcase) | Videojuego 2D en Godot, en desarrollo con una diseñadora 2D. |
-| KanjiZen | [kanjizen-showcase](https://github.com/calinrus-dev/kanjizen-showcase) | Entrenamiento de japonés con recuerdo activo, MECA, Flick y progreso local. |
-| Nhur | [nhur-showcase](https://github.com/calinrus-dev/nhur-showcase) | Comunidades, conversación y Entradas modulares; desarrollo con Expo. |
-| agent-workstation | [repositorio público](https://github.com/calinrus-dev/agent-workstation) | Configuración portable para Codex, Claude Code y Google Antigravity en Linux y Windows. Autenticación, sesiones y permisos quedan por equipo. |
+| Project | Repository | Stack | Release |
+| --- | --- | --- | --- |
+| OpticDeck | [opticdeck](https://github.com/calinrus-dev/opticdeck) | Go | v0.3.0 |
+| Better Visual | [better-magnifier](https://github.com/calinrus-dev/better-magnifier) | C++ (Windhawk mod) | v1.2.0 |
+| FrameVolt | [framevolt](https://github.com/calinrus-dev/framevolt) | Python, Java | v0.1.0 |
+| CloudDesk | [clouddesk](https://github.com/calinrus-dev/clouddesk) | Rust/Tauri, React, Python | v0.1.0, experimental |
+| agent-workstation | [agent-workstation](https://github.com/calinrus-dev/agent-workstation) | Shell, PowerShell | — |
 
-Otros casos del portfolio: Caja Clara, ModelLedger, Malphas y ECB Tool. Comprueba su showcase antes de describir funciones o disponibilidad. ECB Tool puede presentarse como proyecto de software histórico; no convierte el perfil actual en un perfil de productor musical.
+agent-workstation is the portable setup for Codex, Claude Code and Google Antigravity on Linux and Windows; authentication, sessions and permissions stay per machine.
 
-## LinkedIn y networking
+Upstream contributions:
 
-Premium Business está activo. El botón «Ver mi cartera» apunta al portfolio; Open Profile permite contacto gratuito. Instagram figura en contacto. El titular y «Acerca de» reflejan desarrollo, proyectos y el enfoque técnico anterior.
+- bevyengine/bevy: merged [#25995](https://github.com/bevyengine/bevy/pull/25995), [#26050](https://github.com/bevyengine/bevy/pull/26050), [#26051](https://github.com/bevyengine/bevy/pull/26051), [#26454](https://github.com/bevyengine/bevy/pull/26454); open [#26052](https://github.com/bevyengine/bevy/pull/26052).
+- CapSoftware/Cap: open [#2911](https://github.com/CapSoftware/Cap/pull/2911).
 
-Publicaciones de referencia ya existentes:
+Keep the bevy and Cap forks while those PRs are open.
+
+## Private products
+
+The main implementation and product data stay private. They are summarized on one page: https://github.com/calinrus-dev/portfolio. A product listed there is not open source and is not necessarily available for download.
+
+| Product | Status that can be shared |
+| --- | --- |
+| Atelier 3D | Desktop 3D studio; version 1.0 for Windows under license. Looking for QA and testing with real cases. |
+| Morgenstern | Writing studio and editorial pipeline with review and approval. React + Tauri 2, Rust and Python. Beta in preparation; no announced date. |
+| Etherune | 2D video game in Godot, in development with a 2D designer. |
+| BarrientosCare | Beauty e-commerce live at https://barrientoscare.es. |
+| KanjiZen | Japanese training with active recall, MECA, Flick and local progress. |
+| Nhur | Communities, conversation and modular Entries; built with Expo. |
+
+The only remaining product showcase is [atelier-3d-showcase](https://github.com/calinrus-dev/atelier-3d-showcase), which hosts the v1.0 Windows installer and QA license requests. All other `*-showcase` repositories were made private on 2026-12-01; do not link them. Caja Clara, ModelLedger, Malphas, Glow, ECB Tool, AutoTube and G Factory are no longer presented publicly.
+
+## LinkedIn and networking
+
+Premium Business is active. The "View my portfolio" button points to the portfolio; Open Profile allows free contact. Instagram is listed under contact. The headline and "About" reflect development, projects and the technical focus above.
+
+Existing reference posts:
 
 - [Morgenstern](https://www.linkedin.com/feed/update/urn:li:activity:7511241094802685952/)
 - [Etherune](https://www.linkedin.com/feed/update/urn:li:activity:7511262546050514944/)
 - [agent-workstation](https://www.linkedin.com/feed/update/urn:li:activity:7511399985687736320/)
 
-Lee la publicación y sus respuestas antes de intervenir. Aporta una observación, una pregunta o una prueba concreta. Usa pocos hashtags relevantes; evita relleno, comentarios idénticos y enlaces promocionales fuera de contexto. Networking amplio en desarrollo: sistemas, escritorio, móvil, videojuegos, datos e infraestructura. Respeta los límites y controles de LinkedIn; no los sortees.
+Read the post and its replies before engaging. Contribute an observation, a question or a concrete piece of evidence. Use a few relevant hashtags; avoid filler, identical comments and out-of-context promotional links. Broad networking in development: systems, desktop, mobile, games, data and infrastructure. Respect LinkedIn's limits and controls; do not circumvent them.
 
-Para mostrar Morgenstern usa capturas reales de la interfaz actual con proyectos de demostración. No publiques manuscritos, lore privado, claves, datos personales, logs ni pantallas de cuentas. Conserva el anuncio de beta como próxima hasta que una entrega verificable permita actualizarlo.
+To show Morgenstern, use real screenshots of the current interface with demo projects. Do not publish manuscripts, private lore, keys, personal data, logs or account screens. Keep the beta announcement as upcoming until a verifiable release allows updating it.
 
-Antes de una nueva acción externa, consulta la petición vigente y las reglas de la herramienta. Este contexto no es una autorización permanente ni un mandato de automatización. Guarda pruebas de los cambios y distingue lo ejecutado de lo propuesto.
+Before any new external action, check the current request and the tool's rules. This context is not a permanent authorization or an automation mandate. Keep evidence of changes and distinguish what was done from what was proposed.
 
-## Actualización
+## Updating
 
-La fuente compartida es este archivo en agent-workstation. Corrige aquí datos y preferencias; aplica los instaladores en cada equipo. Verifica estados de producto y perfil antes de reutilizar información que pueda haber cambiado. No añadas historiales privados, credenciales ni listas de contactos a este repositorio público.
+The shared source is this file in agent-workstation. Correct data and preferences here; apply the installers on each machine. Verify product and profile status before reusing information that may have changed. Do not add private histories, credentials or contact lists to this public repository.

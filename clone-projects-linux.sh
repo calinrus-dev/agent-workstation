@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-command -v git >/dev/null || { echo 'Instala Git primero.' >&2; exit 1; }
-command -v gh >/dev/null || { echo 'Instala GitHub CLI (gh) primero.' >&2; exit 1; }
+command -v git >/dev/null || { echo 'Install Git first.' >&2; exit 1; }
+command -v gh >/dev/null || { echo 'Install GitHub CLI (gh) first.' >&2; exit 1; }
 gh auth status --hostname github.com >/dev/null 2>&1 || {
-  echo 'Inicia sesión en GitHub: gh auth login' >&2
+  echo 'Sign in to GitHub: gh auth login' >&2
   exit 1
 }
 
@@ -16,7 +16,7 @@ mkdir -p "$root"
 if git lfs version >/dev/null 2>&1; then
   git lfs install >/dev/null
 else
-  echo 'Git LFS no está instalado. Instálalo antes de clonar proyectos con modelos o binarios LFS.' >&2
+  echo 'Git LFS is not installed. Install it before cloning projects with LFS models or binaries.' >&2
   exit 1
 fi
 
@@ -24,7 +24,7 @@ mapfile -t repositories < <(
   gh repo list "$owner" --no-archived --limit 1000 --json nameWithOwner --jq '.[].nameWithOwner'
 )
 if (( ${#repositories[@]} == 0 )); then
-  echo "No se encontraron repositorios para $owner." >&2
+  echo "No repositories found for $owner." >&2
   exit 1
 fi
 
@@ -36,14 +36,14 @@ for repository in "${repositories[@]}"; do
   if [[ "$name" == agent-workstation ]]; then continue; fi
   target="$root/$name"
   if [[ -e "$target" ]]; then
-    echo "EXISTE $target — no se modifica"
+    echo "EXISTS $target — left untouched"
     ((skipped += 1))
     continue
   fi
 
-  echo "CLONANDO $repository"
+  echo "CLONING $repository"
   if ! gh repo clone "$repository" "$target"; then
-    echo "ERROR al clonar $repository" >&2
+    echo "ERROR cloning $repository" >&2
     ((failed += 1))
     continue
   fi
@@ -51,13 +51,13 @@ for repository in "${repositories[@]}"; do
 
   if git -C "$target" show-ref --verify --quiet "refs/remotes/origin/$sync_branch"; then
     if git -C "$target" switch --track -c "$sync_branch" "origin/$sync_branch"; then
-      echo "RAMA $repository → $sync_branch"
+      echo "BRANCH $repository → $sync_branch"
     else
-      echo "ERROR al activar $sync_branch en $repository" >&2
+      echo "ERROR switching to $sync_branch in $repository" >&2
       ((failed += 1))
     fi
   fi
 done
 
-echo "Clonados: $cloned; existentes: $skipped; fallos: $failed. Destino: $root"
+echo "Cloned: $cloned; existing: $skipped; failed: $failed. Target: $root"
 (( failed == 0 ))

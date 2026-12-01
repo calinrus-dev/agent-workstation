@@ -1,4 +1,4 @@
-# Estado local, sesiones y credenciales nunca se sincronizan.
+# Local state, sessions and credentials are never synced.
 .env
 .env.*
 *.local.json

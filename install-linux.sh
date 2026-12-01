@@ -88,28 +88,28 @@ try:
     os.chmod(name, 0o600)
     os.replace(name, p)
 except (OSError, ValueError, TypeError) as error:
-    print(f"Antigravity MCP sin cambios: {error}")
+    print(f"Antigravity MCP unchanged: {error}")
 PY
 else
-  echo "Instala Python 3 para añadir Context7 a Antigravity, o hazlo desde el panel MCP."
+  echo "Install Python 3 to add Context7 to Antigravity, or add it from the MCP panel."
 fi
 
 if [[ "${AGENT_WORKSTATION_SKIP_INTEGRATIONS:-0}" != 1 ]]; then
   if command -v claude >/dev/null 2>&1; then
     if ! claude mcp get context7 >/dev/null 2>&1; then
-      claude mcp add --transport http context7 --scope user https://mcp.context7.com/mcp || echo "Añade Context7 desde Claude Code manualmente."
+      claude mcp add --transport http context7 --scope user https://mcp.context7.com/mcp || echo "Add Context7 to Claude Code manually."
     fi
   else
-    echo "Claude Code aún no está en PATH; al instalarlo ejecuta: claude mcp add --transport http context7 --scope user https://mcp.context7.com/mcp"
+    echo "Claude Code is not on PATH yet; after installing it run: claude mcp add --transport http context7 --scope user https://mcp.context7.com/mcp"
   fi
 
   if command -v rtk >/dev/null 2>&1; then
-    rtk init -g --codex --auto-patch || echo "Revisa la inicialización de RTK para Codex."
-    rtk init -g --auto-patch || echo "Revisa la inicialización de RTK para Claude Code."
+    rtk init -g --codex --auto-patch || echo "Check the RTK initialization for Codex."
+    rtk init -g --auto-patch || echo "Check the RTK initialization for Claude Code."
   else
-    echo "RTK aún no está en PATH; instala Rust Token Killer y ejecuta: rtk init -g --codex; rtk init -g"
+    echo "RTK is not on PATH yet; install Rust Token Killer and run: rtk init -g --codex; rtk init -g"
   fi
 fi
 
-echo "Configuración aplicada. Copias anteriores: $backup_dir"
-echo "Verifica: codex mcp list; claude mcp list; rtk gain"
+echo "Configuration applied. Previous copies: $backup_dir"
+echo "Verify: codex mcp list; claude mcp list; rtk gain"

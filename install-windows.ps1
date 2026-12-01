@@ -38,5 +38,5 @@ foreach ($name in @('graphify-local', 'local-dev-tools')) {
   }
 }
 
-Write-Output "Instrucciones y skills aplicadas. Copias anteriores: $backup"
-Write-Output 'Codex config.toml, hooks, MCP y credenciales de Windows no se han modificado.'
+Write-Output "Instructions and skills applied. Previous copies: $backup"
+Write-Output 'Codex config.toml, hooks, MCP servers and Windows credentials were not modified.'
