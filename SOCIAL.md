@@ -1,12 +1,12 @@
 # Calin's social context
 
-Last reviewed: 1 December 2026. This file holds public context and preferences; on its own it does not authorize posts, messages, invitations or profile changes.
+Last reviewed: 2 December 2026. This file holds public context and preferences; on its own it does not authorize posts, messages, invitations or profile changes.
 
 ## Identity and accounts
 
 - LinkedIn: https://www.linkedin.com/in/calinrus-dev/
 - GitHub: https://github.com/calinrus-dev
-- Portfolio: https://github.com/calinrus-dev/portfolio
+- Product showcase: https://github.com/calinrus-dev/atelier-3d-showcase
 - Instagram: https://www.instagram.com/c4linrus/
 
 The current professional identity is software development: applications, tools and video games. Rust, Tauri, React, TypeScript, Expo and React Native; Python for tooling and orchestration; experience with Dart, Flutter and Godot. Focus on data-oriented design, local-first, measured performance and accessibility.
@@ -17,7 +17,7 @@ The former personal brand for music production and instrumentals, El Conde Beats
 
 In conversation: direct, explained Spanish, with technical sarcasm when it fits. English when the conversation requires it. GitHub content is English. Concrete sentences, useful questions and opinions backed by code or tests. Criticize decisions and arguments; avoid personal attacks, gratuitous superiority and invented "elite" credentials.
 
-Tone references: the GitHub profile README and the portfolio. The Spanish phrases «La RAM no es un trastero» (RAM is not a junk room), «cada dependencia se gana su sitio» (every dependency earns its place), «si pesa, que trabaje» (if it's heavy, it had better work) and «la CPU no lee el diagrama de arquitectura» (the CPU doesn't read the architecture diagram) express the criterion; they are not catchphrases to repeat in every reply.
+Tone references: the GitHub profile README and the Atelier 3D showcase. The Spanish phrases «La RAM no es un trastero» (RAM is not a junk room), «cada dependencia se gana su sitio» (every dependency earns its place), «si pesa, que trabaje» (if it's heavy, it had better work) and «la CPU no lee el diagrama de arquitectura» (the CPU doesn't read the architecture diagram) express the criterion; they are not catchphrases to repeat in every reply.
 
 Look first at data, copies, allocations, layout and repeated work. Measure the full path, including Python/Rust boundaries and representative workloads. Do not turn a preference for Rust or Tauri into performance guarantees. Explain the limits of each test. The interface matters: contrast, keyboard, focus, scaling and touch adaptation.
 
@@ -28,9 +28,9 @@ GitHub content is English, terse and technical. Open source leads the profile:
 | Project | Repository | Stack | Release |
 | --- | --- | --- | --- |
 | OpticDeck | [opticdeck](https://github.com/calinrus-dev/opticdeck) | Go | v0.3.0 |
-| Better Visual | [better-visual](https://github.com/calinrus-dev/better-visual) | C++ (Windhawk mod) | v1.2.0 |
-| FrameVolt | [framevolt](https://github.com/calinrus-dev/framevolt) | Python, Java | v0.1.0 |
-| CloudDesk | [clouddesk](https://github.com/calinrus-dev/clouddesk) | Rust/Tauri, React, Python | v0.1.0, experimental |
+| Better Magnifier | [better-magnifier](https://github.com/calinrus-dev/better-magnifier) | C++ (Windhawk mod) | [Latest release](https://github.com/calinrus-dev/better-magnifier/releases/latest) |
+| FrameVolt | [framevolt](https://github.com/calinrus-dev/framevolt) | Python, Java | v0.1.0 prerelease, Android viewer APK |
+| CloudDesk | [clouddesk](https://github.com/calinrus-dev/clouddesk) | Rust/Tauri, React, Python | v0.1.0 prerelease, source archive |
 | agent-workstation | [agent-workstation](https://github.com/calinrus-dev/agent-workstation) | Shell, PowerShell | — |
 
 agent-workstation is the portable setup for Codex, Claude Code and Google Antigravity on Linux and Windows; authentication, sessions and permissions stay per machine.
@@ -44,7 +44,7 @@ Keep the bevy and Cap forks while those PRs are open.
 
 ## Private products
 
-The main implementation and product data stay private. They are summarized on one page: https://github.com/calinrus-dev/portfolio. A product listed there is not open source and is not necessarily available for download.
+The main implementation and product data stay private. Feature only Atelier 3D on the GitHub profile.
 
 | Product | Status that can be shared |
 | --- | --- |
@@ -55,11 +55,11 @@ The main implementation and product data stay private. They are summarized on on
 | KanjiZen | Japanese training with active recall, MECA, Flick and local progress. |
 | Nhur | Communities, conversation and modular Entries; built with Expo. |
 
-The only remaining product showcase is [atelier-3d-showcase](https://github.com/calinrus-dev/atelier-3d-showcase), which hosts the v1.0 Windows installer and QA license requests. All other `*-showcase` repositories were made private on 2026-12-01; do not link them. Caja Clara, ModelLedger, Malphas, Glow, ECB Tool, AutoTube and G Factory are no longer presented publicly.
+Use [atelier-3d-showcase](https://github.com/calinrus-dev/atelier-3d-showcase) for the v1.0 Windows installer, screenshots, shortcut demo and QA license requests.
 
 ## LinkedIn and networking
 
-Premium Business is active. The "View my portfolio" button points to the portfolio; Open Profile allows free contact. Instagram is listed under contact. The headline and "About" reflect development, projects and the technical focus above.
+Premium Business is active. Verify the destination of the "View my portfolio" button before sharing it. Open Profile allows free contact. Instagram is listed under contact. The headline and "About" reflect development, projects and the technical focus above.
 
 Existing reference posts:
 
